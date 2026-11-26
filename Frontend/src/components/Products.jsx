@@ -22,19 +22,19 @@ const FAMILY_CONFIG = [
     ],
     flavours: {
       CHOCOLATE: {
-        front: "/products/mass-gainer/chocolate/front.png",
+        front: "/products/mass-gainer/massgainer1.jpeg",
         gallery: [
           "/products/mass-gainer/massgainer1.jpeg",
-          "/products/mass-gainer/massgainer1.jpeg",
-          "/products/mass-gainer/massgainer1.jpeg",
+          "/products/mass-gainer/massgainer2.jpeg",
+          "/products/mass-gainer/massgainer3.jpeg",
         ],
       },
       KULFI: {
-        front: "/products/mass-gainer/kulfi/front.png",
+        front: "/products/mass-gainer/massgainer-kulfi1.jpeg",
         gallery: [
-          "/products/mass-gainer/kulfi/front.png",
-          "/products/mass-gainer/kulfi/side.png",
-          "/products/mass-gainer/kulfi/back.png",
+          "/products/mass-gainer/massgainer-kulfi1.jpeg",
+          "/products/mass-gainer/massgainer-kulfi2.jpeg",
+          "/products/mass-gainer/massgainer-kulfi3.jpeg",
         ],
       },
     },
@@ -55,19 +55,19 @@ const FAMILY_CONFIG = [
     ],
     flavours: {
       CHOCOLATE: {
-        front: "/products/lean-mass-gainer/chocolate/front.png",
+        front: "/products/lean-mass/leangainer1.jpeg",
         gallery: [
-          "/products/lean-mass-gainer/chocolate/front.png",
-          "/products/lean-mass-gainer/chocolate/side.png",
-          "/products/lean-mass-gainer/chocolate/back.png",
+          "/products/lean-mass/leangainer1.jpeg",
+          "/products/lean-mass/leangainer2.jpeg",
+          "/products/lean-mass/leangainer3.jpeg",
         ],
       },
       KULFI: {
-        front: "/products/lean-mass-gainer/kulfi/front.png",
+        front: "/products/lean-mass/leangainer-kulfi1.jpeg",
         gallery: [
-          "/products/lean-mass-gainer/kulfi/front.png",
-          "/products/lean-mass-gainer/kulfi/side.png",
-          "/products/lean-mass-gainer/kulfi/back.png",
+          "/products/lean-mass/leangainer-kulfi1.jpeg",
+          "/products/lean-mass/leangainer-kulfi2.jpeg",
+          "/products/lean-mass/leangainer-kulfi3.jpeg",
         ],
       },
     },
@@ -88,19 +88,19 @@ const FAMILY_CONFIG = [
     ],
     flavours: {
       CHOCOLATE: {
-        front: "/products/essential-whey/chocolate/front.png",
+        front: "/products/essential-whey/essentialwhey1.jpeg",
         gallery: [
-          "/products/essential-whey/chocolate/front.png",
-          "/products/essential-whey/chocolate/side.png",
-          "/products/essential-whey/chocolate/back.png",
+          "/products/essential-whey/essentialwhey1.jpeg",
+          "/products/essential-whey/essentialwhey2.jpeg",
+          "/products/essential-whey/essentialwhey3.jpeg",
         ],
       },
       KULFI: {
-        front: "/products/essential-whey/kulfi/front.png",
+        front: "/products/essential-whey/essentialwhey-kulfi1.jpeg",
         gallery: [
-          "/products/essential-whey/kulfi/front.png",
-          "/products/essential-whey/kulfi/side.png",
-          "/products/essential-whey/kulfi/back.png",
+          "/products/essential-whey/essentialwhey-kulfi1.jpeg",
+          "/products/essential-whey/essentialwhey-kulfi2.jpeg",
+          "/products/essential-whey/essentialwheykulfi3.jpeg",
         ],
       },
     },
@@ -121,19 +121,19 @@ const FAMILY_CONFIG = [
     ],
     flavours: {
       CHOCOLATE: {
-        front: "/products/whey/chocolate/front.jpeg",
+        front: "/products/whey/whey1.jpeg",
         gallery: [
-          "/products/whey/chocolate/front.jpeg",
-          "/products/whey/chocolate/side.jpeg",
-          "/products/whey/chocolate/back.jpeg",
+          "/products/whey/whey1.jpeg",
+          "/products/whey/whey2.jpeg",
+          "/products/whey/whey3.jpeg",
         ],
       },
       KULFI: {
-        front: "/products/whey/kulfi/front.jpeg",
+        front: "/products/whey/whey-kulfi1.jpeg",
         gallery: [
-          "/products/whey/kulfi/front.jpeg",
-          "/products/whey/kulfi/side.jpeg",
-          "/products/whey/kulfi/back.png",
+          "/products/whey/whey-kulfi1.jpeg",
+          "/products/whey/whey-kulfi2.jpeg",
+          "/products/whey/whey-kulfi3.jpeg",
         ],
       },
     },
@@ -362,9 +362,7 @@ export default function Products() {
                     {selectedFlavour} FLAVOUR
                   </span>
 
-                  <span className="product-variant-view-hint">
-                    VIEW PRODUCT ↗
-                  </span>
+
                 </div>
               </a>
 

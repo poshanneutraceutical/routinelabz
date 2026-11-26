@@ -18,14 +18,14 @@ const PRODUCT_PRESENTATION = [
     ],
     galleries: {
       CHOCOLATE: [
-        "/products/mass-gainer/chocolate/front.png",
-        "/products/mass-gainer/chocolate/side.png",
-        "/products/mass-gainer/chocolate/back.png",
+        "/products/mass-gainer/massgainer1.jpeg",
+        "/products/mass-gainer/massgainer2.jpeg",
+        "/products/mass-gainer/massgainer3.jpeg",
       ],
       KULFI: [
-        "/products/mass-gainer/kulfi/front.png",
-        "/products/mass-gainer/kulfi/side.png",
-        "/products/mass-gainer/kulfi/back.png",
+        "/products/mass-gainer/massgainer-kulfi1.jpeg",
+        "/products/mass-gainer/massgainer-kulfi2.jpeg",
+        "/products/mass-gainer/massgainer-kulfi3.jpeg",
       ],
     },
   },
@@ -41,14 +41,14 @@ const PRODUCT_PRESENTATION = [
     ],
     galleries: {
       CHOCOLATE: [
-        "/products/lean-mass-gainer/chocolate/front.png",
-        "/products/lean-mass-gainer/chocolate/side.png",
-        "/products/lean-mass-gainer/chocolate/back.png",
+        "/products/lean-mass/leangainer1.jpeg",
+        "/products/lean-mass/leangainer2.jpeg",
+        "/products/lean-mass/leangainer3.jpeg",
       ],
       KULFI: [
-        "/products/lean-mass-gainer/kulfi/front.png",
-        "/products/lean-mass-gainer/kulfi/side.png",
-        "/products/lean-mass-gainer/kulfi/back.png",
+        "/products/lean-mass/leangainer-kulfi1.jpeg",
+        "/products/lean-mass/leangainer-kulfi2.jpeg",
+        "/products/lean-mass/leangainer-kulfi3.jpeg",
       ],
     },
   },
@@ -64,14 +64,14 @@ const PRODUCT_PRESENTATION = [
     ],
     galleries: {
       CHOCOLATE: [
-        "/products/essential-whey/chocolate/front.png",
-        "/products/essential-whey/chocolate/side.png",
-        "/products/essential-whey/chocolate/back.png",
+        "/products/essential-whey/essentialwhey1.jpeg",
+        "/products/essential-whey/essentialwhey2.jpeg",
+        "/products/essential-whey/essentialwhey3.jpeg",
       ],
       KULFI: [
-        "/products/essential-whey/kulfi/front.png",
-        "/products/essential-whey/kulfi/side.png",
-        "/products/essential-whey/kulfi/back.png",
+        "/products/essential-whey/essentialwhey-kulfi1.jpeg",
+        "/products/essential-whey/essentialwhey-kulfi2.jpeg",
+        "/products/essential-whey/essentialwheykulfi3.jpeg",
       ],
     },
   },
@@ -87,18 +87,18 @@ const PRODUCT_PRESENTATION = [
     ],
     galleries: {
       CHOCOLATE: [
-        "/products/whey/chocolate/front.jpeg",
-        "/products/whey/chocolate/side.jpeg",
-        "/products/whey/chocolate/back.jpeg",
+        "/products/whey/whey1.jpeg",
+        "/products/whey/whey2.jpeg",
+        "/products/whey/whey3.jpeg",
       ],
       KULFI: [
-        "/products/whey/kulfi/front.jpeg",
-        "/products/whey/kulfi/side.jpeg",
-        "/products/whey/kulfi/back.png",
+        "/products/whey/whey-kulfi1.jpeg",
+        "/products/whey/whey-kulfi2.jpeg",
+        "/products/whey/whey-kulfi3.jpeg",
       ],
     },
   },
-] as const;
+];
 
 type Flavour = "CHOCOLATE" | "KULFI";
 

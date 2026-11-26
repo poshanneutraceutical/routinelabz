@@ -4,24 +4,30 @@ import { useCart } from "../context/CartContext";
 
 function getCartImage(productName: string) {
   const name = String(productName || "").toLowerCase();
-  const flavour = name.includes("kulfi") ? "kulfi" : "chocolate";
+  const kulfi = name.includes("kulfi");
 
   if (name.includes("lean mass gainer")) {
-    return `/products/lean-mass-gainer/${flavour}/front.png`;
+    return kulfi
+      ? "/products/lean-mass/leangainer-kulfi1.jpeg"
+      : "/products/lean-mass/leangainer1.jpeg";
   }
 
   if (name.includes("essential whey")) {
-    return `/products/essential-whey/${flavour}/front.png`;
+    return kulfi
+      ? "/products/essential-whey/essentialwhey-kulfi1.jpeg"
+      : "/products/essential-whey/essentialwhey1.jpeg";
   }
 
   if (name.includes("mass gainer")) {
-    return `/products/mass-gainer/${flavour}/front.png`;
+    return kulfi
+      ? "/products/mass-gainer/massgainer-kulfi1.jpeg"
+      : "/products/mass-gainer/massgainer1.jpeg";
   }
 
   if (name.includes("whey protein") || name.startsWith("whey")) {
-    return flavour === "kulfi"
-      ? "/products/whey/kulfi/front.jpeg"
-      : "/products/whey/chocolate/front.jpeg";
+    return kulfi
+      ? "/products/whey/whey-kulfi1.jpeg"
+      : "/products/whey/whey1.jpeg";
   }
 
   return "/routine labz.png";
