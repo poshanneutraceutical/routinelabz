@@ -24,7 +24,7 @@ public class EmailService {
     public void sendContactEmail(
             String name,
             String email,
-            String phone,
+            String subject,
             String message) {
 
         try {
@@ -38,7 +38,7 @@ public class EmailService {
             mail.setText(
                     "Name : " + name + "\n\n" +
                             "Email : " + email + "\n\n" +
-                            "Phone : " + phone + "\n\n" +
+                            "Subject : " + subject + "\n\n" +
                             "Message :\n" + message
             );
 
