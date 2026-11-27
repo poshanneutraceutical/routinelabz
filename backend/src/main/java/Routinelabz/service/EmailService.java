@@ -20,7 +20,7 @@ public class EmailService {
     @Value("${company.email}")
     private String companyEmail;
 
-
+    @Async
     public void sendContactEmail(
             String name,
             String email,
@@ -53,7 +53,7 @@ public class EmailService {
         }
     }
 
-
+    @Async
     public void sendDistributorInquiryEmail(
             String fullName,
             String email,
