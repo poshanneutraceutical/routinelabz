@@ -1,7 +1,80 @@
 
 import React from "react";
 import "./ManufacturingDetails.css";
-import { manufacturingPageData as data } from "./manufacturingPageData";
+
+const data = {
+  pageTitle: "Product Information",
+
+  marketer: {
+    name: "ROUTINE LABZ",
+    logo: "",
+    tagline: "SPORTS NUTRITION  •  PERFORMANCE",
+
+    description: [
+      "Routine Labz is a sports nutrition brand focused on supporting active lifestyles with thoughtfully developed nutrition products.",
+      "Our products are created with a focus on quality, consistency and the needs of people who make fitness part of their routine.",
+      "We are committed to clear product information and a customer-first experience."
+    ],
+
+    contacts: [
+      {
+        label: "Website",
+        value: "routinelabz.com",
+        href: "https://routinelabz.com",
+        icon: "globe",
+        external: true,
+      },
+      {
+        label: "Email",
+        value: "routinelabzinfo@gmail.com",
+        href: "mailto:routinelabzinfo@gmail.com",
+        icon: "mail",
+      },
+      {
+        label: "Phone",
+        value: "+91 97727 33319",
+        href: "tel:+919772733319",
+        icon: "phone",
+      },
+      {
+        label: "Instagram",
+        value: "",
+        href: "",
+        icon: "instagram",
+        external: true,
+      },
+    ],
+  },
+
+  manufacturer: {
+    name: "Poshan Nutraceuticals LLP",
+
+    description: [
+      "Poshan Nutraceuticals LLP is the manufacturing partner for the products presented on this page.",
+      "The manufacturing facility produces nutrition and wellness products with a focus on quality and consistency."
+    ],
+
+    details: [
+      {
+        label: "Address",
+        value: "INDUSTRIAL AREA SITAPURA , JAIPUR , RAJASTHAN , 302022",
+        icon: "pin",
+      },
+      {
+        label: "E-mail",
+        value: "poshanneutraceutical@gmail.com",
+        icon: "mail",
+      },
+      {
+        label: "FSSAI License",
+        value: "12226999000836",
+        icon: "shield",
+      },
+    ],
+
+    certificationImage: "",
+  },
+};
 
 function LineIcon({ name, className = "" }) {
   const common = {
@@ -22,24 +95,34 @@ function LineIcon({ name, className = "" }) {
         <path d="M9 21v-4h6v4M8 7h2m4 0h2M8 11h2m4 0h2M8 14h2m4 0h2" />
       </>
     ),
+
     factory: (
       <>
         <path d="M3 21V9l6 3V8l6 4V5l6 3v13H3Z" />
         <path d="M7 17h2m3 0h2m3 0h2M7 21v-4m5 4v-4m5 4v-4" />
       </>
     ),
+
     globe: (
       <>
         <circle cx="12" cy="12" r="9" />
         <path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18" />
       </>
     ),
+
     mail: (
       <>
         <rect x="3" y="5" width="18" height="14" rx="2" />
         <path d="m4 7 8 6 8-6" />
       </>
     ),
+
+    phone: (
+      <>
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.14 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.84.58 2.8.7A2 2 0 0 1 22 16.92Z" />
+      </>
+    ),
+
     instagram: (
       <>
         <rect x="3" y="3" width="18" height="18" rx="5" />
@@ -47,12 +130,14 @@ function LineIcon({ name, className = "" }) {
         <path d="M17.5 6.5h.01" />
       </>
     ),
+
     pin: (
       <>
         <path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z" />
         <circle cx="12" cy="10" r="2.5" />
       </>
     ),
+
     shield: (
       <>
         <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z" />
@@ -81,6 +166,7 @@ function ContactRow({ item }) {
         {item.label && (
           <span className="rl-contact-label">{item.label}</span>
         )}
+
         <span className="rl-contact-value">{item.value}</span>
       </span>
     </>
@@ -214,23 +300,19 @@ export default function ManufacturingDetails() {
             </div>
           </div>
 
-          {/* CERTIFICATION */}
-          <div className="rl-subsection rl-certification-section">
-            <SectionLabel>Certification</SectionLabel>
 
-            {manufacturer.certificationImage ? (
-              <img
-                className="rl-certification-image"
-                src={manufacturer.certificationImage}
-                alt="Manufacturer certifications"
-              />
-            ) : (
-              <div className="rl-certification-placeholder">
-                Add your certification artwork and set its path in
-                manufacturingPageData.js
-              </div>
-            )}
-          </div>
+{/* CERTIFICATION */}
+<div className="rl-subsection rl-certification-section">
+  <SectionLabel>Certification</SectionLabel>
+
+  <img
+    className="rl-certification-image"
+    src="/public/certificates.jpeg"
+    alt="Poshan Nutraceuticals LLP Certification"
+    loading="lazy"
+  />
+</div>
+
         </section>
 
         <footer className="rl-page-footer">

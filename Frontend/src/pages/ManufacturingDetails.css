@@ -215,6 +215,10 @@
   text-align: left;
 }
 
+.rl-contact-list {
+  gap: 16px;
+}
+
 .rl-contact-row,
 .rl-detail-row {
   display: flex;
@@ -260,28 +264,33 @@
 .rl-contact-copy,
 .rl-detail-copy {
   display: grid;
-  gap: 3px;
+  gap: 4px;
 
   min-width: 0;
 }
 
-.rl-contact-label {
-  color: #777;
+/* CONTACT HEADINGS */
 
-  font-size: 10px;
-  font-weight: 700;
+.rl-contact-label {
+  color: #333238;
+
+  font-size: 12px;
+  font-weight: 800;
 
   letter-spacing: .04em;
   text-transform: uppercase;
 }
 
+/* CONTACT INFORMATION */
+
 .rl-contact-value {
   overflow-wrap: anywhere;
 
-  color: #44434a;
+  color: #333238;
 
-  font-size: 12px;
-  line-height: 1.45;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.55;
 }
 
 /* MANUFACTURER CARD */
@@ -316,17 +325,24 @@
   margin-top: 34px;
 }
 
+/* ADDRESS, E-MAIL AND FSSAI LICENSE HEADINGS */
+
 .rl-detail-copy strong {
   color: #333238;
 
-  font-size: 12px;
-  line-height: 1.35;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.4;
+  letter-spacing: .01em;
 }
+
+/* MANUFACTURING DETAIL VALUES */
 
 .rl-detail-copy > span {
   color: #66656a;
 
-  font-size: 12px;
+  font-size: 13px;
+  font-weight: 500;
   line-height: 1.55;
 
   overflow-wrap: anywhere;
@@ -426,5 +442,26 @@
     flex-basis: 36px;
     width: 36px;
     height: 36px;
+  }
+
+  /* CONTACT TEXT ON MOBILE */
+
+  .rl-contact-label {
+    font-size: 11px;
+  }
+
+  .rl-contact-value {
+    font-size: 13px;
+  }
+
+  /* MANUFACTURING HEADINGS ON MOBILE */
+
+  .rl-detail-copy strong {
+    font-size: 13px;
+    font-weight: 800;
+  }
+
+  .rl-detail-copy > span {
+    font-size: 12px;
   }
 }
